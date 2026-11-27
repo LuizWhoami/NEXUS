@@ -1,7 +1,7 @@
 # NEXUS Intelligence
 
 **Understand your business. Predict what comes next.**
-
+ 
 Plataforma SaaS multi-tenant de Business Intelligence, Análise Preditiva e Inteligência Estratégica orientada por dados reais.
 
 ## Stack Tecnológica (Execução Local Nativa)
