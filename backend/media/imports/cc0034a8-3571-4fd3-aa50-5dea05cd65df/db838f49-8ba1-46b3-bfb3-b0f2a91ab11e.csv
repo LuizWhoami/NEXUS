@@ -1,0 +1,4 @@
+codigo;tipo;valor;data_competencia;data_pagamento;categoria;cliente
+TX-001;RECEITA;1.500,50;10/11/2026;12/11/2026;Assinaturas;Empresa X
+TX-002;DESPESA;450,00;11/11/2026;11/11/2026;Infraestrutura Cloud;AWS
+TX-003;RECEITA;2.300,00;15/11/2026;;Consultoria;Empresa Y

@@ -148,8 +148,10 @@ class MembershipViewSet(viewsets.ReadOnlyModelViewSet):
     permission_classes = [IsAuthenticated, IsOrganizationMember]
 
     def get_queryset(self):
-        return Membership.objects.select_related("user", "organization", "role").filter(
-            organization=self.request.tenant_org
+        return (
+            Membership.objects.select_related("user", "organization", "role")
+            .filter(organization=self.request.tenant_org)
+            .order_by("created_at")
         )
 
     @action(

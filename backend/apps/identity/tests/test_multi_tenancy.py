@@ -65,7 +65,7 @@ class TestMultiTenancyAndAuth:
         )
         blocked_res = self.client.get("/api/v1/organizations/members/")
         assert blocked_res.status_code == 403
-        assert blocked_res.data["error"]["code"] == "tenant_access_denied"
+        assert blocked_res.json()["error"]["code"] == "tenant_access_denied"
 
     def test_invitation_flow_and_rbac_enforcement(self):
         owner = User.objects.create_user(

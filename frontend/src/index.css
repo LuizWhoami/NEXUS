@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  * {
+    @apply border-nexus-border;
+  }
+
+  body {
+    @apply bg-nexus-void text-zinc-100 font-sans;
+    background-image:
+      radial-gradient(circle at 15% 0%, rgba(16, 185, 129, 0.06), transparent 36%),
+      radial-gradient(circle at 85% 10%, rgba(16, 185, 129, 0.04), transparent 32%);
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-nexus-emerald/70 ring-offset-2 ring-offset-nexus-void;
+  }
+}
+
+@layer components {
+  .nexus-card {
+    @apply rounded-xl border border-nexus-border bg-nexus-obsidian/90 backdrop-blur-sm;
+  }
+
+  .nexus-input {
+    @apply w-full rounded-lg border border-nexus-border bg-nexus-graphite px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-500 transition focus:border-nexus-emerald focus:outline-none focus:ring-1 focus:ring-nexus-emerald;
+  }
+
+  .nexus-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-nexus-emerald px-4 py-2.5 text-sm font-medium text-zinc-950 shadow-glow transition hover:bg-nexus-emeraldBright disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .nexus-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-nexus-border bg-nexus-graphite px-4 py-2.5 text-sm font-medium text-zinc-200 transition hover:border-zinc-600 hover:bg-nexus-slate disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
